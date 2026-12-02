@@ -58,6 +58,11 @@ These rules exist so that BitDevs participants can speak freely within the event
 - **Silent payments for Electrum**: Following an Electrum plugin for sending to silent payment addresses, spscand is a new scanner that detects incoming BIP-352 payments from your own node or BIP-352 filters, without asking any server about your addresses or transactions.
   - [https://delvingbitcoin.org/t/silent-payments-for-electrum/3078](https://delvingbitcoin.org/t/silent-payments-for-electrum/3078)
 
+#### Post-quantum
+
+- **NAEST: watch-only wallets and stealth addresses for post-quantum Bitcoin**: A research proposal that extends the AES-based FAEST signature scheme with a nested AES evaluation, so a watch-only device can derive child public keys from a viewing key while spending still needs the secret key, plus a variant that supports stealth addresses.
+  - [https://delvingbitcoin.org/t/introducing-naest-watch-only-wallets-and-stealth-addresses-for-post-quantum-bitcoin/3139](https://delvingbitcoin.org/t/introducing-naest-watch-only-wallets-and-stealth-addresses-for-post-quantum-bitcoin/3139)
+
 #### Lightning Network
 
 - **LNbits: stop your servers**: Following a wave of attacks, LNbits urged all users to shut down their servers immediately until a set of security patches is released.
