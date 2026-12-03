@@ -63,6 +63,9 @@ These rules exist so that BitDevs participants can speak freely within the event
 - **NAEST: watch-only wallets and stealth addresses for post-quantum Bitcoin**: A research proposal that extends the AES-based FAEST signature scheme with a nested AES evaluation, so a watch-only device can derive child public keys from a viewing key while spending still needs the secret key, plus a variant that supports stealth addresses.
   - [https://delvingbitcoin.org/t/introducing-naest-watch-only-wallets-and-stealth-addresses-for-post-quantum-bitcoin/3139](https://delvingbitcoin.org/t/introducing-naest-watch-only-wallets-and-stealth-addresses-for-post-quantum-bitcoin/3139)
 
+- **NSA: immediate actions to push toward post-quantum**: The NSA urges owners, operators and vendors of National Security Systems to immediately accelerate their move to post-quantum cryptography, citing recent discoveries that frontier AI companies disclosed to the government, while stating these do not present an immediate, widespread threat to cryptography in use.
+  - [https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF)
+
 #### Lightning Network
 
 - **LNbits: stop your servers**: Following a wave of attacks, LNbits urged all users to shut down their servers immediately until a set of security patches is released.
