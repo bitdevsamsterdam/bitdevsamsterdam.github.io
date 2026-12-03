@@ -53,6 +53,11 @@ These rules exist so that BitDevs participants can speak freely within the event
 - **Testnet 5 launch**: Anthony Towns announced mining of the Testnet 5 genesis block timed to a mainnet difficulty retarget, and invited hashrate to help bootstrap the network through a 0%-fee solo-mining pool.
   - [https://gnusha.org/pi/bitcoindev/avINnoG-1r242rAw@erisian.com.au/](https://gnusha.org/pi/bitcoindev/avINnoG-1r242rAw@erisian.com.au/)
 
+#### Mining
+
+- **Stratum Local**: A draft BIP and reference implementation for home miners to mine directly against their own Bitcoin Core node over a LAN, using a compact binary protocol on top of Core's mining IPC instead of Stratum V1's JSON or the WAN-oriented handshakes of Stratum V2 and DATUM; it already runs on Bitaxe and ASIC hardware.
+  - [https://delvingbitcoin.org/t/stratum-local-a-binary-local-mining-protocol-for-home-miners-and-lans/3146](https://delvingbitcoin.org/t/stratum-local-a-binary-local-mining-protocol-for-home-miners-and-lans/3146)
+
 #### Wallets and privacy
 
 - **Silent payments for Electrum**: Following an Electrum plugin for sending to silent payment addresses, spscand is a new scanner that detects incoming BIP-352 payments from your own node or BIP-352 filters, without asking any server about your addresses or transactions.
